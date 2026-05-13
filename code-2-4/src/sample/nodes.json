@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "name": "CLASS 01"
+    },
+    {
+        "id": 2,
+        "name": "CLASS 02"
+    },
+    {
+        "id": 3,
+        "name": "CLASS 03"
+    },
+    {
+        "id": 4,
+        "name": "CLASS 04"
+    },
+    {
+        "id": 5,
+        "name": "CLASS 05"
+    },
+    {
+        "id": 6,
+        "name": "CLASS 06"
+    },
+    {
+        "id": 7,
+        "name": "CLASS 07"
+    },
+    {
+        "id": 8,
+        "name": "CLASS 08"
+    },
+    {
+        "id": 9,
+        "name": "CLASS 09"
+    },
+    {
+        "id": 10,
+        "name": "CLASS 10"
+    },
+    {
+        "id": 11,
+        "name": "CLASS 11"
+    },
+    {
+        "id": 12,
+        "name": "LAB 01"
+    },
+    {
+        "id": 13,
+        "name": "LAB 02"
+    },
+    {
+        "id": 14,
+        "name": "LAB 03"
+    },
+    {
+        "id": 15,
+        "name": "LAB 04"
+    },
+    {
+        "id": 16,
+        "name": "HOD CABIN"
+    },
+    {
+        "id": 17,
+        "name": "STAFFROOM 01"
+    },
+    {
+        "id": 18,
+        "name": "STAFFROOM 02"
+    },
+    {
+        "id": 19,
+        "name": "WASH ROOM"
+    },
+    {
+        "id": 20,
+        "name": "MBA WASHROOM"
+    },
+    {
+        "id": 21,
+        "name": "LIFT 01"
+    },
+    {
+        "id": 22,
+        "name": "LIFT 02"
+    },
+    {
+        "id": 23,
+        "name": "LIFT 03"
+    },
+    {
+        "id": 24,
+        "name": "LIFT 04"
+    },
+    {
+        "id": 25,
+        "name": "MBA BLOCK"
+    }
+]
